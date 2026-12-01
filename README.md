@@ -68,8 +68,9 @@ flowchart LR
 
 ## Repository
 
-- [`notebooks/`](notebooks) — image-captioning training and inference, VQA fine-tuning and inference, banknote
-  recognition (SIFT / ORB).
+- [`ai/image-captioning/`](ai/image-captioning) — training and inference notebooks.
+- [`ai/vqa/`](ai/vqa) — PaliGemma fine-tuning and the Arabic speech-to-answer inference notebook.
+- [`ai/banknote-recognition/`](ai/banknote-recognition) — SIFT and ORB classification and testing notebooks.
 - [`docs/evaluation.md`](docs/evaluation.md) — the full evaluation tables and model details.
 - Model weights (`model_15.h5`, the deployed captioning model) are attached to the repository's **Releases**.
 - Datasets are not included: Flickr8k and VQAv2 are available from their original sources.
