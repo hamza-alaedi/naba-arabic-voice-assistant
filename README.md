@@ -69,8 +69,11 @@ flowchart LR
 ## Repository
 
 - [`ai/image-captioning/`](ai/image-captioning) — training and inference notebooks.
-- [`ai/vqa/`](ai/vqa) — PaliGemma fine-tuning and the Arabic speech-to-answer inference notebook.
+- [`ai/vqa/`](ai/vqa) — PaliGemma fine-tuning and the Arabic speech-to-answer inference notebook; [`ai/vqa/experiments/`](ai/vqa/experiments) holds the BLIP and SmolVLM runs it was compared with.
 - [`ai/banknote-recognition/`](ai/banknote-recognition) — SIFT and ORB classification and testing notebooks.
+- [`ai/speech/`](ai/speech) — Arabic speech-to-text and text-to-speech experiments.
+- [`backend/`](backend) — the Django REST Framework API: banknote recognition, image captioning, volunteer accounts (JWT) and audio recordings.
+- [`mobile/`](mobile) — the Flutter app: the blind-user voice journey in Arabic and the volunteer journey.
 - [`docs/evaluation.md`](docs/evaluation.md) — the full evaluation tables and model details.
 - Model weights (`model_15.h5`, the deployed captioning model) are attached to the repository's **Releases**.
 - Datasets are not included: Flickr8k and VQAv2 are available from their original sources.
